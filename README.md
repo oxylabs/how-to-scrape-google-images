@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-images&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -115,7 +115,7 @@ After the installation of packages, start by creating a new Python file and impo
 
 ### Step 3 - Structure the payload
 
-The Google Image Scraper API has the ```source```, ```query```, and ```context``` parameters that are mandatory if you want to extract Google Images. All other parameters, such as ```geo_location```, ```parse```, and ```pages```, are optional and allow you to modify the result according to your needs. The details of these and other parameters can be found in the official [documentation](https://developers.oxylabs.io/api-targets/search-engines/google/search/image-search). 
+The Google Image Scraper API has the ```source```, ```query```, and ```context``` parameters that are mandatory if you want to extract Google Images. All other parameters, such as ```geo_location```, ```parse```, and ```pages```, are optional and allow you to modify the result according to your needs. The details of these and other parameters can be found in the official [documentation](https://developers.oxylabs.io/api-targets/search-engines/google/search/image-search?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-images&groupid=877). 
 
 The payload is structured as follows:
 
