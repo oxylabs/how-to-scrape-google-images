@@ -88,7 +88,7 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 ## Scrape public Google Images data with Oxylabs API 
 
-You can also scrape public Google Images data with [Google Images Search API](https://oxylabs.io/products/scraper-api/serp/google/images?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-images&groupid=877). Keep in mind that this is a paid tool but you may get a free 7-day trial. Once you get the trial (or a subscription), you'll have to create a user account on the Oxylabs dashboard and get the API credentials. These credentials will be used in the later stages.
+You can also scrape public Google Images data with [Google Images Search API](https://oxylabs.io/products/scraper-api/serp/google/images?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-images&groupid=877). Keep in mind that this is a paid tool. Once you have a subscription, you'll have to create a user account on the Oxylabs dashboard and get the API credentials. These credentials will be used in the later stages. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 ### Notes
 Different from the Free Google Image scraper, this particular scraper scrapes based on query, rather than the image URL. Get more information about this approach on our blog post on [How to Scrape Google Lens Results](https://oxylabs.io/blog/how-to-scrape-google-lens-results?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-images&groupid=877). 
 
